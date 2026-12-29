@@ -1,3 +1,3 @@
-# <color=purple>Korivo Util Discord Bot</color>
+# Korivo Util Discord Bot
 
 **https://korivo.lol/docs**
